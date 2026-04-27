@@ -1,0 +1,6 @@
+app/node_modules/
+app/.env
+app/data/
+app/*.db
+app/*.db-shm
+app/*.db-wal
